@@ -1,13 +1,13 @@
 window.BOARD = {
- "asOf": "2026-12-16T00:46:57Z",
+ "asOf": "2026-12-17T22:47:02Z",
  "wizard": {
   "legs": [
    {
     "id": "base-500",
     "start": 500.0,
     "equity": 500.0,
-    "ticks": 89,
-    "lastTick": "2026-12-15",
+    "ticks": 91,
+    "lastTick": "2026-12-17",
     "openN": 0,
     "closedN": 0,
     "wins": 0,
@@ -49,8 +49,8 @@ window.BOARD = {
     "id": "base-1500",
     "start": 1500.0,
     "equity": 1437.0,
-    "ticks": 84,
-    "lastTick": "2026-12-15",
+    "ticks": 86,
+    "lastTick": "2026-12-17",
     "openN": 0,
     "closedN": 3,
     "wins": 1,
@@ -108,13 +108,13 @@ window.BOARD = {
      }
     ],
     "spark": [
-     1202.5,
-     1270.0,
      1047.5,
      1115.0,
      1125.0,
      1117.5,
      1080.0,
+     1437.0,
+     1437.0,
      1437.0,
      1437.0,
      1437.0,
@@ -143,12 +143,12 @@ window.BOARD = {
    {
     "id": "base-5000",
     "start": 5000.0,
-    "equity": 2636.0,
-    "ticks": 69,
-    "lastTick": "2026-12-15",
-    "openN": 1,
-    "closedN": 10,
-    "wins": 4,
+    "equity": 3211.0,
+    "ticks": 71,
+    "lastTick": "2026-12-17",
+    "openN": 0,
+    "closedN": 11,
+    "wins": 5,
     "trades": [
      {
       "symbol": "EFA",
@@ -330,12 +330,15 @@ window.BOARD = {
       "contracts": 1,
       "entry_date": "2026-12-10",
       "entry_S": 249.89,
-      "last_mark": 21.1
+      "last_mark": 26.85,
+      "exit_date": "2026-12-17",
+      "exit_mid": 26.85,
+      "reason": "signal_exit",
+      "pnl": 470.0,
+      "days_held": 7
      }
     ],
     "spark": [
-     4208.5,
-     4296.0,
      4073.5,
      4141.0,
      4151.0,
@@ -363,15 +366,17 @@ window.BOARD = {
      2618.5,
      2751.0,
      2808.5,
-     2636.0
+     2636.0,
+     2511.0,
+     3211.0
     ]
    },
    {
     "id": "debit-1500",
     "start": 1500.0,
     "equity": 1500.0,
-    "ticks": 69,
-    "lastTick": "2026-12-15",
+    "ticks": 71,
+    "lastTick": "2026-12-17",
     "openN": 0,
     "closedN": 0,
     "wins": 0,
@@ -413,8 +418,8 @@ window.BOARD = {
     "id": "spread-1500",
     "start": 1500.0,
     "equity": 1509.5,
-    "ticks": 84,
-    "lastTick": "2026-12-15",
+    "ticks": 86,
+    "lastTick": "2026-12-17",
     "openN": 0,
     "closedN": 1,
     "wins": 1,
@@ -476,12 +481,12 @@ window.BOARD = {
    {
     "id": "spread-10k",
     "start": 10000.0,
-    "equity": 9120.0,
-    "ticks": 69,
-    "lastTick": "2026-12-15",
-    "openN": 3,
-    "closedN": 5,
-    "wins": 2,
+    "equity": 9250.0,
+    "ticks": 71,
+    "lastTick": "2026-12-17",
+    "openN": 2,
+    "closedN": 6,
+    "wins": 3,
     "trades": [
      {
       "symbol": "SPY",
@@ -584,6 +589,26 @@ window.BOARD = {
       "pnl": -232.5
      },
      {
+      "symbol": "SPY",
+      "expiry": "2027-01-15",
+      "dte_entry": 31,
+      "short_K": 670.0,
+      "long_K": 665.0,
+      "width": 5.0,
+      "credit": 1.15,
+      "contracts": 1,
+      "margin": 385.0,
+      "delta_at_entry": -0.314,
+      "iv_at_entry": 0.235,
+      "entry_date": "2026-12-15",
+      "entry_S": 688.57,
+      "last_mark": 0.41500000000000004,
+      "exit_date": "2026-12-17",
+      "exit_mark": 0.415,
+      "reason": "profit_take",
+      "pnl": 73.5
+     },
+     {
       "symbol": "AMZN",
       "expiry": "2027-01-15",
       "dte_entry": 36,
@@ -597,7 +622,7 @@ window.BOARD = {
       "iv_at_entry": 0.383,
       "entry_date": "2026-12-10",
       "entry_S": 249.89,
-      "last_mark": 1.1249999999999996
+      "last_mark": 0.6349999999999998
      },
      {
       "symbol": "AAPL",
@@ -613,28 +638,10 @@ window.BOARD = {
       "iv_at_entry": 0.263,
       "entry_date": "2026-12-10",
       "entry_S": 341.43,
-      "last_mark": 2.1750000000000007
-     },
-     {
-      "symbol": "SPY",
-      "expiry": "2027-01-15",
-      "dte_entry": 31,
-      "short_K": 670.0,
-      "long_K": 665.0,
-      "width": 5.0,
-      "credit": 1.15,
-      "contracts": 1,
-      "margin": 385.0,
-      "delta_at_entry": -0.314,
-      "iv_at_entry": 0.235,
-      "entry_date": "2026-12-15",
-      "entry_S": 688.57,
-      "last_mark": 1.15
+      "last_mark": 2.1000000000000005
      }
     ],
     "spark": [
-     10063.5,
-     10074.5,
      10109.0,
      10128.0,
      10128.0,
@@ -662,30 +669,21 @@ window.BOARD = {
      9245.0,
      9220.0,
      9180.0,
-     9120.0
+     9120.0,
+     9133.0,
+     9250.0
     ]
    },
    {
     "id": "scalp-learn-2500",
     "start": 2500.0,
-    "equity": 2362.43,
-    "ticks": 50,
-    "lastTick": "2026-12-15",
+    "equity": 2510.98,
+    "ticks": 52,
+    "lastTick": "2026-12-17",
     "openN": 0,
-    "closedN": 40,
-    "wins": 12,
+    "closedN": 41,
+    "wins": 13,
     "trades": [
-     {
-      "symbol": "AMD",
-      "side": "long",
-      "entry": "2026-10-19T14:30:00",
-      "exit": "2026-10-20T13:30:00",
-      "reason": "stop",
-      "r": -1.01,
-      "ret": -0.04736,
-      "pnl": -50.51,
-      "booked": "2026-10-20"
-     },
      {
       "symbol": "AMD",
       "side": "long",
@@ -949,11 +947,20 @@ window.BOARD = {
       "ret": -0.02562,
       "pnl": -50.97,
       "booked": "2026-12-14"
+     },
+     {
+      "symbol": "NVDA",
+      "side": "long",
+      "entry": "2026-12-16T17:30:00",
+      "exit": "2026-12-17T14:30:00",
+      "reason": "target",
+      "r": 2.971,
+      "ret": 0.05391,
+      "pnl": 148.55,
+      "booked": "2026-12-17"
      }
     ],
     "spark": [
-     2494.66,
-     2494.66,
      2494.66,
      2494.66,
      2535.49,
@@ -981,7 +988,9 @@ window.BOARD = {
      2314.35,
      2314.35,
      2362.43,
-     2362.43
+     2362.43,
+     2362.43,
+     2510.98
     ]
    },
    {
@@ -1304,6 +1313,6 @@ window.BOARD = {
     ]
    }
   ],
-  "lastTick": "2026-12-15"
+  "lastTick": "2026-12-17"
  }
 };
