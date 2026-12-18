@@ -1,13 +1,13 @@
 window.BOARD = {
- "asOf": "2026-12-17T22:47:02Z",
+ "asOf": "2026-12-18T22:46:58Z",
  "wizard": {
   "legs": [
    {
     "id": "base-500",
     "start": 500.0,
     "equity": 500.0,
-    "ticks": 91,
-    "lastTick": "2026-12-17",
+    "ticks": 92,
+    "lastTick": "2026-12-18",
     "openN": 0,
     "closedN": 0,
     "wins": 0,
@@ -49,8 +49,8 @@ window.BOARD = {
     "id": "base-1500",
     "start": 1500.0,
     "equity": 1437.0,
-    "ticks": 86,
-    "lastTick": "2026-12-17",
+    "ticks": 87,
+    "lastTick": "2026-12-18",
     "openN": 0,
     "closedN": 3,
     "wins": 1,
@@ -108,11 +108,11 @@ window.BOARD = {
      }
     ],
     "spark": [
-     1047.5,
      1115.0,
      1125.0,
      1117.5,
      1080.0,
+     1437.0,
      1437.0,
      1437.0,
      1437.0,
@@ -144,8 +144,8 @@ window.BOARD = {
     "id": "base-5000",
     "start": 5000.0,
     "equity": 3211.0,
-    "ticks": 71,
-    "lastTick": "2026-12-17",
+    "ticks": 72,
+    "lastTick": "2026-12-18",
     "openN": 0,
     "closedN": 11,
     "wins": 5,
@@ -339,7 +339,6 @@ window.BOARD = {
      }
     ],
     "spark": [
-     4073.5,
      4141.0,
      4151.0,
      4143.5,
@@ -368,6 +367,7 @@ window.BOARD = {
      2808.5,
      2636.0,
      2511.0,
+     3211.0,
      3211.0
     ]
    },
@@ -375,8 +375,8 @@ window.BOARD = {
     "id": "debit-1500",
     "start": 1500.0,
     "equity": 1500.0,
-    "ticks": 71,
-    "lastTick": "2026-12-17",
+    "ticks": 72,
+    "lastTick": "2026-12-18",
     "openN": 0,
     "closedN": 0,
     "wins": 0,
@@ -418,8 +418,8 @@ window.BOARD = {
     "id": "spread-1500",
     "start": 1500.0,
     "equity": 1509.5,
-    "ticks": 86,
-    "lastTick": "2026-12-17",
+    "ticks": 87,
+    "lastTick": "2026-12-18",
     "openN": 0,
     "closedN": 1,
     "wins": 1,
@@ -481,12 +481,12 @@ window.BOARD = {
    {
     "id": "spread-10k",
     "start": 10000.0,
-    "equity": 9250.0,
-    "ticks": 71,
-    "lastTick": "2026-12-17",
-    "openN": 2,
-    "closedN": 6,
-    "wins": 3,
+    "equity": 9368.0,
+    "ticks": 72,
+    "lastTick": "2026-12-18",
+    "openN": 1,
+    "closedN": 7,
+    "wins": 4,
     "trades": [
      {
       "symbol": "SPY",
@@ -622,7 +622,11 @@ window.BOARD = {
       "iv_at_entry": 0.383,
       "entry_date": "2026-12-10",
       "entry_S": 249.89,
-      "last_mark": 0.6349999999999998
+      "last_mark": 0.32999999999999996,
+      "exit_date": "2026-12-18",
+      "exit_mark": 0.33,
+      "reason": "profit_take",
+      "pnl": 67.0
      },
      {
       "symbol": "AAPL",
@@ -638,11 +642,10 @@ window.BOARD = {
       "iv_at_entry": 0.263,
       "entry_date": "2026-12-10",
       "entry_S": 341.43,
-      "last_mark": 2.1000000000000005
+      "last_mark": 1.225
      }
     ],
     "spark": [
-     10109.0,
      10128.0,
      10128.0,
      10128.0,
@@ -671,30 +674,20 @@ window.BOARD = {
      9180.0,
      9120.0,
      9133.0,
-     9250.0
+     9250.0,
+     9368.0
     ]
    },
    {
     "id": "scalp-learn-2500",
     "start": 2500.0,
-    "equity": 2510.98,
-    "ticks": 52,
-    "lastTick": "2026-12-17",
+    "equity": 2459.41,
+    "ticks": 53,
+    "lastTick": "2026-12-18",
     "openN": 0,
-    "closedN": 41,
+    "closedN": 42,
     "wins": 13,
     "trades": [
-     {
-      "symbol": "AMD",
-      "side": "long",
-      "entry": "2026-10-20T15:30:00",
-      "exit": "2026-10-22T13:30:00",
-      "reason": "stop",
-      "r": -1.015,
-      "ret": -0.03357,
-      "pnl": -50.73,
-      "booked": "2026-10-22"
-     },
      {
       "symbol": "NVDA",
       "side": "long",
@@ -958,10 +951,20 @@ window.BOARD = {
       "ret": 0.05391,
       "pnl": 148.55,
       "booked": "2026-12-17"
+     },
+     {
+      "symbol": "NVDA",
+      "side": "short",
+      "entry": "2026-12-18T14:30:00",
+      "exit": "2026-12-18T16:30:00",
+      "reason": "stop",
+      "r": -1.031,
+      "ret": -0.01671,
+      "pnl": -51.57,
+      "booked": "2026-12-18"
      }
     ],
     "spark": [
-     2494.66,
      2494.66,
      2535.49,
      2479.43,
@@ -990,7 +993,8 @@ window.BOARD = {
      2362.43,
      2362.43,
      2362.43,
-     2510.98
+     2510.98,
+     2459.41
     ]
    },
    {
@@ -1313,6 +1317,6 @@ window.BOARD = {
     ]
    }
   ],
-  "lastTick": "2026-12-17"
+  "lastTick": "2026-12-18"
  }
 };
